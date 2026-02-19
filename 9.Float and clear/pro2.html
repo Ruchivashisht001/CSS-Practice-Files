@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .container {
+            border: 3px solid purple;
+            background-color: rgb(65, 141, 141);
+            /* box-sizing: border-box; */
+        }
+
+        h1 {
+            text-align: center;
+            /* text-align: left;
+    text-align: right;
+    text-align: justify; */
+        }
+
+        .Grocery {
+            border: 2px solid black;
+            margin: 20px;
+            padding: 10px 5px;
+            background-color: rgb(192, 154, 125);
+        }
+
+        p,
+        h3 {
+            /* text-align: right; */
+            text-align: justify;
+        }
+         
+        /* float is used to adjust the given box in left, right or center. */
+
+        /* if there are three boxes then we have to give the first two boxes width less than 50% to avoid overlapping. */
+        #Fruits {
+            float: left;
+            width: 45%;
+           
+        }
+
+        #DryFruits {
+            float: right;
+            width: 45%;
+           
+        }
+
+        #Vegetables {
+            /* float: left; */
+
+            /* clear is used in third box to aovid overlapping and we have to give the value of float to clear. */
+            clear: both;
+            width: 100;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Grocery Store</h1>
+        <div id="Fruits" class="Grocery">
+            <h3>Fruits</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et nam veritatis accusantium eveniet fuga ea
+                sequi. Qui odit, nesciunt quae dolorum sed rerum voluptates illum tempora inventore corporis eaque aut!
+            </p>
+        </div>
+        <div id="DryFruits" class="Grocery">
+            <h3> Dry Fruits</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et nam veritatis accusantium eveniet fuga ea
+                sequi. Qui odit, nesciunt quae dolorum sed rerum voluptates illum tempora inventore corporis eaque aut!
+            </p>
+        </div>
+        <div id="Vegetables" class="Grocery">
+            <h3>Vegetables</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et nam veritatis accusantium eveniet fuga ea
+                sequi. Qui odit, nesciunt quae dolorum sed rerum voluptates illum tempora inventore corporis eaque aut!
+            </p>
+        </div>
+
+    </div>
+</body>
+
+</html>
